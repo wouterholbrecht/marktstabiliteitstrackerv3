@@ -39,7 +39,7 @@ signals:
     #     KRE noteert intussen veel hoger, dus deze vloer is historisch/legacy.
     #     Zet enabled: true als je hem toch mee wil laten wegen in de status.
     absolute_floor: 31.5
-    absolute_floor_enabled: false
+    absolute_floor_enabled: true
     higher_is_worse: false
 
   # -------------------------------------------------------------------------
